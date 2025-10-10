@@ -11,11 +11,6 @@
 import { GastoService } from "../services/gasto.service.js";
 console.log("Fichero main.js cargado correctamente");
 
-document.addEventListener("DOMContentLoaded", () => {
-  console.log("main.js OK, servicio enlazado:", typeof GastoService);
-  GastoService.almacenarGastos();   // ← precarga histórico y totales
-});
-
 // ----------------------------------------------- (! NO TOCAR ) ------------------------------------------------------
 let ultimoId = 18; // Último ID de tu lista inicial
 let segundos = 5;
